@@ -1,0 +1,85 @@
+<aetgt:getResponse xmlns:aetgt="http://schemas.active-endpoints.com/appmodules/repository/2010/10/avrepository.xsd"
+                   xmlns:types1="http://schemas.active-endpoints.com/appmodules/repository/2010/10/avrepository.xsd">
+   <types1:Item>
+      <types1:EntryId>xGomUhGdwOLIFvu-gt-1793072-2026-05-15T15:29:57.381Z::tf.xml</types1:EntryId>
+      <types1:Name>Taskflow6</types1:Name>
+      <types1:MimeType>application/xml+taskflow</types1:MimeType>
+      <types1:Description/>
+      <types1:AppliesTo/>
+      <types1:Tags/>
+      <types1:VersionLabel>1.0</types1:VersionLabel>
+      <types1:State>CURRENT</types1:State>
+      <types1:ProcessGroup/>
+      <types1:CreatedBy>927622bad012@mkce.ac.in</types1:CreatedBy>
+      <types1:CreationDate>2026-05-15T15:29:57Z</types1:CreationDate>
+      <types1:ModifiedBy/>
+      <types1:PublicationStatus>unpublished</types1:PublicationStatus>
+      <types1:Entry>
+         <taskflow xmlns="http://schemas.active-endpoints.com/appmodules/screenflow/2010/10/avosScreenflow.xsd"
+                   xmlns:tfm="http://schemas.active-endpoints.com/appmodules/screenflow/2021/04/taskflowModel.xsd"
+                   xmlns:list="urn:activevos:spi:list:functions"
+                   GUID="9plukZNpzaxc7W0euYDN6m"
+                   displayName="Taskflow6"
+                   name="Taskflow6"
+                   overrideAPIName="false">
+            <parameterSet xmlns="http://schemas.active-endpoints.com/appmodules/screenflow/2021/04/taskflowModel.xsd"/>
+            <appliesTo/>
+            <description/>
+            <tags/>
+            <generator>Informatica Process Designer 11</generator>
+            <tempFields>
+               <field description="" name="Data Task 1" type="string"/>
+               <field description="" name="Data Task 2" type="string"/>
+            </tempFields>
+            <notes/>
+            <deployment skipIfRunning="false" suspendOnFault="false" tracingLevel="verbose">
+               <rest/>
+            </deployment>
+            <flow id="a">
+               <start id="b">
+                  <link id="mp72m9p9" targetId="mp72m9p8"/>
+               </start>
+               <service id="mp72m9p8">
+                  <title>Data Task 1</title>
+                  <serviceName>ICSExecuteDataTask</serviceName>
+                  <serviceGUID/>
+                  <serviceInput/>
+                  <serviceOutput/>
+                  <link id="mp72m9pu" targetId="mp72m9pt"/>
+               </service>
+               <service id="mp72m9qj">
+                  <title>Data Task 2</title>
+                  <serviceName>ICSExecuteDataTask</serviceName>
+                  <serviceGUID/>
+                  <serviceInput/>
+                  <serviceOutput/>
+                  <link id="mp72m9ql" targetId="c"/>
+               </service>
+               <container id="mp72m9pt" type="exclusive">
+                  <title>Decision 1</title>
+                  <flow id="mp72m9px">
+                     <link id="mp72m9py" targetId="mp72m9pt" type="containerLink"/>
+                  </flow>
+                  <flow id="mp72m9q0">
+                     <link id="mp72m9q1" targetId="mp72m9pt" type="containerLink"/>
+                  </flow>
+                  <link id="mp72m9pw" targetId="mp72m9px" type="containerLink">
+                     <condition source="formula">
+                        <function name="string-equals">
+                           <arg name="left" source="formula">{1==0}</arg>
+                           <arg name="right">SUCCESS</arg>
+                        </function>
+                     </condition>
+                  </link>
+                  <link id="mp72m9qk" targetId="mp72m9qj"/>
+                  <link id="mp72m9pz" targetId="mp72m9q0" type="containerLink"/>
+               </container>
+               <end id="c"/>
+            </flow>
+         </taskflow>
+      </types1:Entry>
+      <types1:GUID>9plukZNpzaxc7W0euYDN6m</types1:GUID>
+      <types1:DisplayName>Taskflow6</types1:DisplayName>
+   </types1:Item>
+   <types1:CurrentServerDateTime>2026-05-16T04:15:49.357Z</types1:CurrentServerDateTime>
+</aetgt:getResponse>

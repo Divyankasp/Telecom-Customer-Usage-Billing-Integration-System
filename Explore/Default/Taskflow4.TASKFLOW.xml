@@ -1,0 +1,81 @@
+<aetgt:getResponse xmlns:aetgt="http://schemas.active-endpoints.com/appmodules/repository/2010/10/avrepository.xsd"
+                   xmlns:types1="http://schemas.active-endpoints.com/appmodules/repository/2010/10/avrepository.xsd">
+   <types1:Item>
+      <types1:EntryId>E6Eaaaaaaaaaaaa-gt-1721123-2026-05-15T14:33:25.499Z::tf.xml</types1:EntryId>
+      <types1:Name>Taskflow4</types1:Name>
+      <types1:MimeType>application/xml+taskflow</types1:MimeType>
+      <types1:Description/>
+      <types1:AppliesTo/>
+      <types1:Tags/>
+      <types1:VersionLabel>1.0</types1:VersionLabel>
+      <types1:State>CURRENT</types1:State>
+      <types1:ProcessGroup/>
+      <types1:CreatedBy>927622bad012@mkce.ac.in</types1:CreatedBy>
+      <types1:CreationDate>2026-05-15T14:33:26Z</types1:CreationDate>
+      <types1:ModifiedBy>927622bad012@mkce.ac.in</types1:ModifiedBy>
+      <types1:ModificationDate>2026-05-15T14:39:23Z</types1:ModificationDate>
+      <types1:PublicationStatus>unpublished</types1:PublicationStatus>
+      <types1:Entry>
+         <taskflow xmlns="http://schemas.active-endpoints.com/appmodules/screenflow/2010/10/avosScreenflow.xsd"
+                   xmlns:tfm="http://schemas.active-endpoints.com/appmodules/screenflow/2021/04/taskflowModel.xsd"
+                   xmlns:list="urn:activevos:spi:list:functions"
+                   GUID="hJVQA1P0AOBhdMcXtzkyM4"
+                   displayName="Taskflow4"
+                   name="Taskflow4"
+                   overrideAPIName="false">
+            <parameterSet xmlns="http://schemas.active-endpoints.com/appmodules/screenflow/2021/04/taskflowModel.xsd"/>
+            <appliesTo/>
+            <description/>
+            <tags/>
+            <generator>Informatica Process Designer 11</generator>
+            <tempFields>
+               <field description="" name="Data Task 1" type="string"/>
+            </tempFields>
+            <notes/>
+            <deployment skipIfRunning="false" suspendOnFault="false" tracingLevel="verbose">
+               <rest/>
+            </deployment>
+            <flow id="a">
+               <start id="b">
+                  <link id="mp70ogo4" targetId="mp70ogo3"/>
+               </start>
+               <service id="mp70ogo3">
+                  <title>Data Task 1</title>
+                  <serviceName>ICSExecuteDataTask</serviceName>
+                  <serviceGUID/>
+                  <serviceInput/>
+                  <serviceOutput/>
+                  <link id="mp70ogo5" targetId="mp70ogoh"/>
+               </service>
+               <eventContainer id="mp70ogoh">
+                  <service id="mp70ogno">
+                     <title>Notification Task 1</title>
+                     <serviceName>emailNotificationService</serviceName>
+                     <serviceGUID/>
+                     <serviceInput>
+                        <parameter name="Email To" source="constant">spdivyanka1@gmail.com</parameter>
+                        <parameter name="Email Cc" source="constant">927622bad012@mkce.ac.in</parameter>
+                        <parameter name="Email Bcc" source="constant">spdivyanka1@gmail.com</parameter>
+                        <parameter name="Email Subject" source="constant">Taskflow success</parameter>
+                        <parameter name="Email Content Type" source="constant">text</parameter>
+                        <parameter name="Email Body" source="constant"> &lt;p&gt;Workflow completed&lt;/p&gt; </parameter>
+                     </serviceInput>
+                     <serviceOutput/>
+                  </service>
+                  <link id="mp70ognr" targetId="c"/>
+                  <events>
+                     <catch faultField="temp.dummyTF5895/fault"
+                            id="mp70ognl"
+                            interrupting="true"
+                            name="warning"/>
+                  </events>
+               </eventContainer>
+               <end id="c"/>
+            </flow>
+         </taskflow>
+      </types1:Entry>
+      <types1:GUID>hJVQA1P0AOBhdMcXtzkyM4</types1:GUID>
+      <types1:DisplayName>Taskflow4</types1:DisplayName>
+   </types1:Item>
+   <types1:CurrentServerDateTime>2026-05-16T04:15:49.297Z</types1:CurrentServerDateTime>
+</aetgt:getResponse>

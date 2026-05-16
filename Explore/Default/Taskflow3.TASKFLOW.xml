@@ -1,0 +1,86 @@
+<aetgt:getResponse xmlns:aetgt="http://schemas.active-endpoints.com/appmodules/repository/2010/10/avrepository.xsd"
+                   xmlns:types1="http://schemas.active-endpoints.com/appmodules/repository/2010/10/avrepository.xsd">
+   <types1:Item>
+      <types1:EntryId>ltnKLLsciQlBWlD-gt-1681891-2026-05-15T14:20:26.182Z::tf.xml</types1:EntryId>
+      <types1:Name>Taskflow3</types1:Name>
+      <types1:MimeType>application/xml+taskflow</types1:MimeType>
+      <types1:Description/>
+      <types1:AppliesTo/>
+      <types1:Tags/>
+      <types1:VersionLabel>1.0</types1:VersionLabel>
+      <types1:State>CURRENT</types1:State>
+      <types1:ProcessGroup/>
+      <types1:CreatedBy>927622bad012@mkce.ac.in</types1:CreatedBy>
+      <types1:CreationDate>2026-05-15T14:20:26Z</types1:CreationDate>
+      <types1:ModifiedBy>927622bad012@mkce.ac.in</types1:ModifiedBy>
+      <types1:ModificationDate>2026-05-15T14:28:02Z</types1:ModificationDate>
+      <types1:PublicationStatus>unpublished</types1:PublicationStatus>
+      <types1:Entry>
+         <taskflow xmlns="http://schemas.active-endpoints.com/appmodules/screenflow/2010/10/avosScreenflow.xsd"
+                   xmlns:tfm="http://schemas.active-endpoints.com/appmodules/screenflow/2021/04/taskflowModel.xsd"
+                   xmlns:list="urn:activevos:spi:list:functions"
+                   GUID="5cvxl9NR4WDc8tAkLnjzag"
+                   displayName="Taskflow3"
+                   name="Taskflow3"
+                   overrideAPIName="false">
+            <parameterSet xmlns="http://schemas.active-endpoints.com/appmodules/screenflow/2021/04/taskflowModel.xsd"/>
+            <appliesTo/>
+            <description/>
+            <tags/>
+            <generator>Informatica Process Designer 11</generator>
+            <tempFields>
+               <field description="" name="Data Task 1" type="string"/>
+               <field description="" name="Data Task 2" type="string"/>
+            </tempFields>
+            <notes/>
+            <deployment skipIfRunning="false" suspendOnFault="false" tracingLevel="verbose">
+               <rest/>
+            </deployment>
+            <flow id="a">
+               <start id="b">
+                  <link id="mp702vrb" targetId="mp702vra"/>
+               </start>
+               <service id="mp702vra">
+                  <title>Data Task 1</title>
+                  <serviceName>ICSExecuteDataTask</serviceName>
+                  <serviceGUID/>
+                  <serviceInput/>
+                  <serviceOutput/>
+                  <link id="mp702vsr" targetId="mp702vsq"/>
+               </service>
+               <service id="mp702vrg">
+                  <title>Data Task 2</title>
+                  <serviceName>ICSExecuteDataTask</serviceName>
+                  <serviceGUID/>
+                  <serviceInput/>
+                  <serviceOutput/>
+                  <link id="mp702vri" targetId="c"/>
+               </service>
+               <container id="mp702vsq" type="exclusive">
+                  <title>Decision 1</title>
+                  <flow id="mp702vsu">
+                     <link id="mp702vsv" targetId="mp702vsq" type="containerLink"/>
+                  </flow>
+                  <flow id="mp702vsx">
+                     <link id="mp702vsy" targetId="mp702vsq" type="containerLink"/>
+                  </flow>
+                  <link id="mp702vst" targetId="mp702vsu" type="containerLink">
+                     <condition source="formula">
+                        <function name="string-equals">
+                           <arg name="left" source="formula">{1==1}</arg>
+                           <arg name="right">SUCCESS</arg>
+                        </function>
+                     </condition>
+                  </link>
+                  <link id="mp702vsw" targetId="mp702vsx" type="containerLink"/>
+                  <link id="mp702vss" targetId="mp702vrg"/>
+               </container>
+               <end id="c"/>
+            </flow>
+         </taskflow>
+      </types1:Entry>
+      <types1:GUID>5cvxl9NR4WDc8tAkLnjzag</types1:GUID>
+      <types1:DisplayName>Taskflow3</types1:DisplayName>
+   </types1:Item>
+   <types1:CurrentServerDateTime>2026-05-16T04:15:49.382Z</types1:CurrentServerDateTime>
+</aetgt:getResponse>

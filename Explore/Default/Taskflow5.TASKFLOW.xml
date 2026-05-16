@@ -1,0 +1,72 @@
+<aetgt:getResponse xmlns:aetgt="http://schemas.active-endpoints.com/appmodules/repository/2010/10/avrepository.xsd"
+                   xmlns:types1="http://schemas.active-endpoints.com/appmodules/repository/2010/10/avrepository.xsd">
+   <types1:Item>
+      <types1:EntryId>clkZ2sBsoZduD2L-gt-1816737-2026-05-15T15:22:04.904Z::tf.xml</types1:EntryId>
+      <types1:Name>Taskflow5</types1:Name>
+      <types1:MimeType>application/xml+taskflow</types1:MimeType>
+      <types1:Description/>
+      <types1:AppliesTo/>
+      <types1:Tags/>
+      <types1:VersionLabel>1.0</types1:VersionLabel>
+      <types1:State>CURRENT</types1:State>
+      <types1:ProcessGroup/>
+      <types1:CreatedBy>927622bad012@mkce.ac.in</types1:CreatedBy>
+      <types1:CreationDate>2026-05-15T15:22:05Z</types1:CreationDate>
+      <types1:ModifiedBy/>
+      <types1:PublicationStatus>published</types1:PublicationStatus>
+      <types1:PublishedBy>927622bad012@mkce.ac.in</types1:PublishedBy>
+      <types1:PublicationDate>2026-05-15T15:22:10Z</types1:PublicationDate>
+      <types1:PublishedContributionId>project:/tf.Taskflow5/Taskflow5.tf.xml</types1:PublishedContributionId>
+      <types1:Entry>
+         <taskflow xmlns="http://schemas.active-endpoints.com/appmodules/screenflow/2010/10/avosScreenflow.xsd"
+                   xmlns:tfm="http://schemas.active-endpoints.com/appmodules/screenflow/2021/04/taskflowModel.xsd"
+                   xmlns:list="urn:activevos:spi:list:functions"
+                   GUID="ixU5SRYt16wkwRy11y3HiC"
+                   displayName="Taskflow5"
+                   name="Taskflow5"
+                   overrideAPIName="false">
+            <parameterSet xmlns="http://schemas.active-endpoints.com/appmodules/screenflow/2021/04/taskflowModel.xsd"/>
+            <appliesTo/>
+            <description/>
+            <tags/>
+            <generator>Informatica Process Designer 11</generator>
+            <notes/>
+            <deployment skipIfRunning="false" suspendOnFault="false" tracingLevel="verbose">
+               <rest/>
+            </deployment>
+            <flow id="a">
+               <start id="b">
+                  <link id="mp728fvq" targetId="mp728fvo"/>
+               </start>
+               <eventContainer id="mp728fvo">
+                  <service id="mp728fv9">
+                     <title>Notification Task 1</title>
+                     <serviceName>emailNotificationService</serviceName>
+                     <serviceGUID/>
+                     <serviceInput>
+                        <parameter name="Email To" source="constant">spdivyanka1@gmail.com</parameter>
+                        <parameter name="Email Cc" source="constant"/>
+                        <parameter name="Email Bcc" source="constant"/>
+                        <parameter name="Email Subject" source="constant">Workflow success</parameter>
+                        <parameter name="Email Content Type" source="constant">text</parameter>
+                        <parameter name="Email Body" source="constant"/>
+                     </serviceInput>
+                     <serviceOutput/>
+                  </service>
+                  <link id="mp728fw0" targetId="c"/>
+                  <events>
+                     <catch faultField="temp.dummyTF5895/fault"
+                            id="mp728fv6"
+                            interrupting="true"
+                            name="warning"/>
+                  </events>
+               </eventContainer>
+               <end id="c"/>
+            </flow>
+         </taskflow>
+      </types1:Entry>
+      <types1:GUID>ixU5SRYt16wkwRy11y3HiC</types1:GUID>
+      <types1:DisplayName>Taskflow5</types1:DisplayName>
+   </types1:Item>
+   <types1:CurrentServerDateTime>2026-05-16T04:15:49.329Z</types1:CurrentServerDateTime>
+</aetgt:getResponse>
